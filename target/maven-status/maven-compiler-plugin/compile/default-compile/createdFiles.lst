@@ -1,0 +1,8 @@
+com\duoc\inventario\App.class
+com\duoc\inventario\Inventario.class
+com\duoc\inventario\ui\MenuPrincipal.class
+com\duoc\inventario\core\Inventario.class
+com\duoc\inventario\model\Producto$Builder.class
+com\duoc\inventario\service\InventarioService.class
+com\duoc\inventario\report\ReporteInventario.class
+com\duoc\inventario\model\Producto.class

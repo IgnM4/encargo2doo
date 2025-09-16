@@ -1,0 +1,3 @@
+com\duoc\inventario\core\InventarioTest.class
+com\duoc\inventario\model\ProductoTest.class
+com\duoc\inventario\integration\InventarioIntegrationTest.class
